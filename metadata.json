@@ -1,0 +1,5 @@
+{
+  "name": "Student Management System",
+  "description": "A comprehensive dashboard for managing student records with CRUD operations, featuring a modern and intuitive interface.",
+  "requestFramePermissions": []
+}
